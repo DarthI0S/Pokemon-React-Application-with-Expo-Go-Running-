@@ -10,7 +10,7 @@ database through HTTP requests.
 ## Requirements
 -Node Js
 -MySQL server (database engine) 
--Expo Go (or an emulatotion alternative)
+-Expo Go (or an emulation alternative)
 -React native
 
 ## Execution
