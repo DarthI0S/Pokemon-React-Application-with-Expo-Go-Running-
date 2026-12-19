@@ -2,8 +2,8 @@ const mysql = require('mysql2');
 
 const connection = mysql.createConnection({
     host: 'localhost',
-    user: 'root',
-    password: 'porQsoy.batm4n',
+    user: ' ', //user designated 
+    password: ' ', //password if needed
     database: 'mi_app'
 });
 
