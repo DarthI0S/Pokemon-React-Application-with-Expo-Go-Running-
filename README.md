@@ -8,10 +8,10 @@ a REST API that connects the mobile frontend to a MySQL
 database through HTTP requests.
 
 ## Requirements
--Node Js
--MySQL server (database engine) 
--Expo Go (or an emulation alternative)
--React native
+-Node Js <br>
+-MySQL server (database engine) <br>
+-Expo Go (or an emulation alternative)<br>
+-React native<br>
 
 ## Execution
 
